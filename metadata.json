@@ -1,0 +1,5 @@
+{
+  "name": "Solid Geometry Pi Calculator",
+  "description": "Calculates the volume and surface area of spheres, cylinders, and cones in terms of Pi (π), providing exact fractional representations. Includes AI-powered explanations for the math steps.",
+  "requestFramePermissions": []
+}
